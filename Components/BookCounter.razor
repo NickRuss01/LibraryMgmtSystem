@@ -1,0 +1,13 @@
+@namespace LibraryUi
+
+<p>Books added this session: @count</p>
+<button @onclick="AddOne">Add one</button>
+
+@code {
+    private int count = 0;
+
+    private void AddOne()
+    {
+        count++;
+    }
+}
